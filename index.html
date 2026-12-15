@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thiệp Giáng Sinh Pixel Art</title>
+  <meta name="description" content="Thiệp Giáng Sinh pixel art tương tác với khung cảnh đêm đông ấm áp, nhạc nền Giáng Sinh và lá thư chúc mừng.">
+  <meta name="theme-color" content="#0b132b">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:title" content="Thiệp Giáng Sinh Pixel Art">
+  <meta property="og:description" content="Thiệp Giáng Sinh pixel art tương tác với khung cảnh đêm đông ấm áp, nhạc nền Giáng Sinh và lá thư chúc mừng.">
+  <link rel="stylesheet" href="asset/style.css">
+</head>
+<body>
+  <main id="stage" class="stage" data-state="building">
+    <!-- Vùng Canvas nền toàn màn hình -->
+    <canvas id="pixelCanvas" aria-label="Khung cảnh Giáng Sinh pixel art"></canvas>
+    <div class="scanlines" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
+
+    <!-- Nhãn tiến trình dựng cảnh -->
+    <div id="timelineBadge" class="timeline-badge" aria-live="polite">Đang dựng khung cảnh...</div>
+
+    <!-- Trạng thái ĐÓNG THƯ gọn gàng ở góc dưới (hiện sau khi dựng cảnh xong) -->
+    <button
+      id="envelopeDock"
+      class="envelope-dock"
+      type="button"
+      aria-label="Nhấn để mở thư Giáng Sinh"
+      aria-expanded="false"
+      aria-controls="letterModal"
+    >
+      <span class="envelope-icon" aria-hidden="true">
+        <span class="env-flap"></span>
+        <span class="env-seal">❄</span>
+      </span>
+      <span class="envelope-label">Nhấn để mở thư</span>
+    </button>
+
+    <!-- Trạng thái MỞ THƯ căn giữa màn hình với backdrop mờ -->
+    <div
+      id="letterModal"
+      class="letter-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="noteTitle"
+      aria-hidden="true"
+    >
+      <div id="letterBackdrop" class="letter-backdrop"></div>
+
+      <div class="letter-center-wrap">
+        <button
+          id="btnCloseLetter"
+          class="btn-close-letter"
+          type="button"
+          aria-label="Đóng lá thư"
+        >✕</button>
+
+        <div class="notebook-wrap">
+          <div class="spiral-spine" aria-hidden="true">
+            <span class="spiral-ring"></span>
+            <span class="spiral-ring"></span>
+            <span class="spiral-ring"></span>
+            <span class="spiral-ring"></span>
+            <span class="spiral-ring"></span>
+            <span class="spiral-ring"></span>
+            <span class="spiral-ring"></span>
+            <span class="spiral-ring"></span>
+            <span class="spiral-ring"></span>
+            <span class="spiral-ring"></span>
+          </div>
+
+          <article class="note-paper">
+            <div class="washi-tape" aria-hidden="true"></div>
+            <div class="paperclip" aria-hidden="true"></div>
+
+            <h1 id="noteTitle" class="note-title"></h1>
+            <div id="noteBody" class="note-body"></div>
+            <div id="noteSignOff" class="note-signoff"></div>
+
+            <div class="sticker" aria-hidden="true">🎄</div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <audio id="bgMusic" src="asset/jingle-and-giggle.mp3" loop preload="metadata"></audio>
+  <script src="asset/scene.js" defer></script>
+  <script src="asset/script.js" defer></script>
+</body>
+</html>
