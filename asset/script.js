@@ -4,9 +4,7 @@
 const LETTER_CONFIG = {
   title: "MERRY CHRISTMAS 🎄",
   bodyLines: [
-    "Mấy hôm nay ra đường thấy đèn lấp lánh, nhạc Giáng Sinh cứ vang lên khắp góc phố, tự dưng trong đầu lại nghĩ ngay tới bạn ❄️",
-    "Mình cũng chẳng rõ là do không khí lễ hội dễ làm người ta xao xuyến, hay do có ai đó đã vô tình chiếm hơi nhiều suy nghĩ của mình dạo gần đây nữa.",
-    "Thôi thì chưa cần tìm câu trả lời vội, cứ chúc bạn một đêm Noel thật ấm áp, bình yên và ngập tràn niềm vui trước đã nhé 🎅✨"
+    "Chúc bạn một mùa Giáng sinh thật vui vẻ và tuyệt vời! 🎄🎅 Hy vọng bạn sẽ luôn cảm thấy ấm áp và thoải mái trong những ngày lễ. Chúc bạn có thể gạt bỏ mọi lo lắng trong suốt mùa Giáng sinh và tìm thấy niềm vui trong mùa lễ hội này. ❄️☃️ Chúc bạn có những giây phút vui vẻ trong mùa đông. Chúc bạn may mắn trong năm mới sắp tới! ✨🎁 Mong bạn luôn nở nụ cười trên khuôn mặt trong mùa lễ hội này và hoàn thành được mọi điều mình mong muốn. ❤️ Hãy giữ gìn sức khỏe nhé! 🧣😊"
   ],
   signOff: "Gửi bạn chút ấm áp mùa đông 🧣"
 };
